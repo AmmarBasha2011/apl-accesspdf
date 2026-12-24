@@ -1,0 +1,20 @@
+{
+  "name": "accesspdf",
+  "package": "accesspdf",
+  "version": "1.0.0",
+  "title": "مكتبة accesspdf للغة APL",
+  "description": "مكتبة accesspdf للغة APL. كلمات عربية للغة APL تلف حزمة accesspdf.",
+  "entry": "accesspdf_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "accesspdf"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "accesspdf"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-accesspdf"
+}
