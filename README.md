@@ -1,3 +1,5 @@
+Last updated: 2026-12-24
+
 # مكتبة accesspdf للغة APL
 
 مكتبة accesspdf للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `accesspdf`.
